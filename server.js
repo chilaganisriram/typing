@@ -13,14 +13,13 @@ app.use(exp.static(path.join(__dirname, './build')))
 //Database connection URL
 const DBurl = process.env.DBURL;
 
-
 //connect with mongodb
 mclient.connect(DBurl)
     .then((client) => {
 
         //get DB object
         let dbObj = client.db("MadhuDB");
-
+        console.log(dbObj);
         //create collection obj
         let userCollectionObj = dbObj.collection("userCollection");
 

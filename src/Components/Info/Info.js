@@ -13,7 +13,7 @@ function Info() {
                     <br />Inspired from <a href="https://monkeytype.com/" target="_blank" id="monkeytype-website">monketype.com<FiExternalLink className='ms-2' /></a><br />*This website is developed as a part of project and all credits are owned by monketype.com<FontAwesomeIcon icon={faPersonPraying} size={150} id="praying" /></p>
             </div>
             <div className='about'>
-                <div>
+                <div>   
                     <h3 className='text-start' style={{ color: "#646669", fontWeight: "900" }}>about</h3>
                     <p style={{ color: "#d1d0c5" }} className="text-start">type is a minimalistic typing test, featuring many test modes, an account system to save your typing speed history and user configurable features like themes, a smooth caret and more.</p>
                 </div>
@@ -48,20 +48,20 @@ function Info() {
                     <h3 className='text-start' style={{ color: "#646669", fontWeight: "900" }}>Contact</h3>
                     <div className='row row-cols-sm-3 row-cols-md-6 row-cols-2 w-100 justify-content-around'>
                         <div className='col mb-2'>
-                            <span><a target="_blank" style={{ textDecoration: "none" }} href="mailto:vembadi.madhu@gmail.com"><FontAwesomeIcon icon={faEnvelope} className="ms-2 me-2" />Mail</a></span>
+                            <span><a target="_blank" style={{ textDecoration: "none" }} href="mailto:chilaganisriram07@gmail.com"><FontAwesomeIcon icon={faEnvelope} className="ms-2 me-2" />Mail</a></span>
+                        </div>
+                        <div className='col mb-2'>j
+                            <span><a target="_blank" style={{ textDecoration: "none" }} href="https://www.linkedin.com/in/sriram-chilagani-78b27a27b/"><FontAwesomeIcon icon={faLinkedin} className="ms-2 me-2" /> LinkedIn</a></span>
                         </div>
                         <div className='col mb-2'>
-                            <span><a target="_blank" style={{ textDecoration: "none" }} href="https://www.linkedin.com/in/madhu-vembadi-078111212/"><FontAwesomeIcon icon={faLinkedin} className="ms-2 me-2" /> LinkedIn</a></span>
+                            <span><a target="_blank" style={{ textDecoration: "none" }} href="https://www.instagram.com/sri_ram_chilagani?igsh=ZGN4eDIwbDRiOGQw"><FontAwesomeIcon icon={faInstagram} className="ms-2 me-2" /> Instagram</a></span>
                         </div>
                         <div className='col mb-2'>
-                            <span><a target="_blank" style={{ textDecoration: "none" }} href="https://www.instagram.com/madhu.vembadi/"><FontAwesomeIcon icon={faInstagram} className="ms-2 me-2" /> Instagram</a></span>
-                        </div>
-                        <div className='col mb-2'>
-                            <span><a target="_blank" style={{ textDecoration: "none" }} href="https://twitter.com/MadhuVembadi"><FontAwesomeIcon icon={faTwitter} className="ms-2 me-2" />Twitter</a></span>
+                            <span><a target="_blank" style={{ textDecoration: "none" }} href="https://twitter.com/Sriram0716"><FontAwesomeIcon icon={faTwitter} className="ms-2 me-2" />Twitter</a></span>
                         </div>
 
                         <div className='col mb-2'>
-                            <span><a target="_blank" style={{ textDecoration: "none" }} href="https://github.com/MadhuVembadi"><FontAwesomeIcon icon={faGithub} className="ms-2 me-2" /> GitHub</a></span>
+                            <span><a target="_blank" style={{ textDecoration: "none" }} href="https://github.com/chilaganisriram"><FontAwesomeIcon icon={faGithub} className="ms-2 me-2" /> GitHub</a></span>
                         </div>
 
 
