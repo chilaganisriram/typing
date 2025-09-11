@@ -3,16 +3,16 @@
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 ### Test Page
-![test page](https://github.com/MadhuVembadi/homerow/blob/master/Screenshots/Test%20page.png?raw=true)
+![test page](https://github.com/chilaganisriram/typing/blob/main/Screenshots/Test%20page.png)
 
 ### Result Page
-![result page](https://github.com/MadhuVembadi/homerow/blob/master/Screenshots/Result%20page.png?raw=true)
+![result page](https://github.com/chilaganisriram/typing/blob/main/Screenshots/result%20sc.png)
 
 ### Profile Page
-![result page](https://github.com/MadhuVembadi/homerow/blob/master/Screenshots/Profile%20Page.png?raw=true)
+![result page](https://github.com/chilaganisriram/typing/blob/main/Screenshots/profile%20sc.png)
 
 ### Settings Page
-![result page](https://github.com/MadhuVembadi/homerow/blob/master/Screenshots/Settings%20Page.png?raw=true)
+![result page](https://github.com/chilaganisriram/typing/blob/main/Screenshots/setting%20sc.png)
 
 ## Available Scripts
 
